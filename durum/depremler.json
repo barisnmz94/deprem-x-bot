@@ -1,32 +1,5 @@
 {
-  "paylasilan": [
-    {
-      "kaynak": "AFAD",
-      "id": "AFAD:734790",
-      "buyukluk": 4.5,
-      "derinlik": 7.2,
-      "enlem": 38.75117,
-      "boylam": 44.74067,
-      "yer": "Khoy, West Azarbaijan (İran)",
-      "il": null,
-      "zaman": "2026-11-21T21:25:51+00:00",
-      "post_zamani": "2026-11-21T22:03:48.895612+00:00",
-      "post_id": "2124262535704781256"
-    },
-    {
-      "kaynak": "AFAD",
-      "id": "AFAD:734792",
-      "buyukluk": 4.0,
-      "derinlik": 7.0,
-      "enlem": 38.80633,
-      "boylam": 44.66883,
-      "yer": "Khoy, West Azarbaijan (İran)",
-      "il": null,
-      "zaman": "2026-11-21T21:42:22+00:00",
-      "post_zamani": "2026-11-21T22:03:48.895612+00:00",
-      "post_id": "2124262536388505862"
-    }
-  ],
+  "paylasilan": [],
   "harcama": {
     "2026-10": 0.015,
     "2026-11": 0.045
