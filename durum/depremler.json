@@ -2,19 +2,6 @@
   "paylasilan": [
     {
       "kaynak": "AFAD",
-      "id": "AFAD:737729",
-      "buyukluk": 4.2,
-      "derinlik": 51.7,
-      "enlem": 36.3565,
-      "boylam": 26.883,
-      "yer": "Ege Denizi",
-      "il": null,
-      "zaman": "2026-12-19T08:30:48+00:00",
-      "post_zamani": "2026-12-19T09:04:06.081260+00:00",
-      "post_id": "2134213174530380069"
-    },
-    {
-      "kaynak": "AFAD",
       "id": "AFAD:737783",
       "buyukluk": 5.7,
       "derinlik": 10.2,
