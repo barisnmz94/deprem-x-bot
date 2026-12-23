@@ -1,19 +1,5 @@
 {
-  "paylasilan": [
-    {
-      "kaynak": "AFAD",
-      "id": "AFAD:737783",
-      "buyukluk": 5.7,
-      "derinlik": 10.2,
-      "enlem": 38.93717,
-      "boylam": 43.75567,
-      "yer": "Muradiye (Van)",
-      "il": "Van",
-      "zaman": "2026-12-19T21:36:21+00:00",
-      "post_zamani": "2026-12-19T21:57:53.182346+00:00",
-      "post_id": "2134407903650189795"
-    }
-  ],
+  "paylasilan": [],
   "harcama": {
     "2026-10": 0.015,
     "2026-11": 0.045,
